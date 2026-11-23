@@ -1,25 +1,25 @@
 class LinearRat < Formula
   desc "A fast, keyboard-first terminal client for Linear"
   homepage "https://github.com/cxrlos/linear-rat"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/cxrlos/linear-rat/releases/download/v0.3.0/linear-rat-aarch64-apple-darwin.tar.xz"
-      sha256 "b78c66afb0ef6a0d755a5a874c29bc9ad1bb91fee3184cfbf69fc4d3bfe3e227"
+      url "https://github.com/cxrlos/linear-rat/releases/download/v0.4.0/linear-rat-aarch64-apple-darwin.tar.xz"
+      sha256 "9496869776b30c67c91c3fa4448785427aa528b2ac42829b4c973f4a150429a9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cxrlos/linear-rat/releases/download/v0.3.0/linear-rat-x86_64-apple-darwin.tar.xz"
-      sha256 "8f9544e2cbd77bbc96ad8d7cd02e953572de71ab0783c2335779569324c16f80"
+      url "https://github.com/cxrlos/linear-rat/releases/download/v0.4.0/linear-rat-x86_64-apple-darwin.tar.xz"
+      sha256 "5eb2490bd0dea5291db7cd4e516389167bfe8fa1f5a9a18f5c3cad92d6a7a664"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/cxrlos/linear-rat/releases/download/v0.3.0/linear-rat-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9c1a785ac3ede49cefa5a4ca26002cbeb384be2343be2ea3f79a8fe1f44e8a77"
+      url "https://github.com/cxrlos/linear-rat/releases/download/v0.4.0/linear-rat-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "58e51512dda2808e2985a0b734f4b029ee83ecf69c90ccce148e748fb0ff150b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cxrlos/linear-rat/releases/download/v0.3.0/linear-rat-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e1676b8c3f89a036cf333b66f4cc32b1ee07fc2c38bfc1c4af7b97e9f8fe1917"
+      url "https://github.com/cxrlos/linear-rat/releases/download/v0.4.0/linear-rat-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3369030bc86899dea5c61d25dd0e1c0ba4b8d25710646ab83b2fd474e3a5ef0e"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
