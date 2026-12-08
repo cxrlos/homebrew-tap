@@ -1,25 +1,25 @@
 class Ratatoist < Formula
   desc "A keyboard-first terminal client for Todoist"
   homepage "https://github.com/cxrlos/ratatoist"
-  version "0.9.0"
+  version "0.10.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/cxrlos/ratatoist/releases/download/v0.9.0/ratatoist-aarch64-apple-darwin.tar.xz"
-      sha256 "f9d57c514a3b1af2c8c13e66d995d525a57a492af708c782972bbdd4e1dea719"
+      url "https://github.com/cxrlos/ratatoist/releases/download/v0.10.0/ratatoist-aarch64-apple-darwin.tar.xz"
+      sha256 "600d8362bf6eea4c6fbf24b7953e3021a0b01c217bd0f9008ee723d550951a18"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cxrlos/ratatoist/releases/download/v0.9.0/ratatoist-x86_64-apple-darwin.tar.xz"
-      sha256 "d415ada6c355749481ddb9f6da8c964da8d41ee11fc80cf96202e5ae1b97e237"
+      url "https://github.com/cxrlos/ratatoist/releases/download/v0.10.0/ratatoist-x86_64-apple-darwin.tar.xz"
+      sha256 "22f634e18866f0b12b31bd85b454790a42752ed6e84d045688b02e9c00476107"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/cxrlos/ratatoist/releases/download/v0.9.0/ratatoist-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7dbb5739c5e7fc2b9f8c9fbeb3de3f6ca99154056e7edaa9a806265786916b96"
+      url "https://github.com/cxrlos/ratatoist/releases/download/v0.10.0/ratatoist-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6744cbb792c084e053960932cf14503d56ca790b11ebe070a0ea93ef25464451"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cxrlos/ratatoist/releases/download/v0.9.0/ratatoist-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b830db86bb22173964315d19b805b782534b400d5f6686d39b34692abd66800c"
+      url "https://github.com/cxrlos/ratatoist/releases/download/v0.10.0/ratatoist-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e3940d1501e9d6eef7ee5d9b6a83f73070edd12e9a0a31efddbfd8bd2b0d996e"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
